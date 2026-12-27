@@ -1,0 +1,1193 @@
+{
+ "faults": {
+  "faults": 80,
+  "faults_named_right": 80,
+  "healthy_batches": 20,
+  "false_alarms": 0,
+  "longest_part_is_the_queue": 80,
+  "by_type": {
+   "slow storage on one host": "10 of 10",
+   "slow simulation on one host": "10 of 10",
+   "slow compile in one tool version": "10 of 10",
+   "one test got slower": "10 of 10",
+   "slow storage everywhere": "10 of 10",
+   "too few licenses": "10 of 10",
+   "upload errors on one host": "10 of 10",
+   "too many jobs": "10 of 10"
+  },
+  "rows": [
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "18 upload errors, 18 of them on host-4. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-4",
+      "chance": 0.2674719115020707
+     }
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 4.8 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 4.754100538277998,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 51 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 7
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "23 upload errors, 23 of them on host-2. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-2",
+      "chance": 0.34655175781808795
+     }
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 3.6 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 3.595530636794865,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 2.1 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.11212897808291
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 51 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 7
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 2.0 times slower than normal on tool sim-4.1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 1.9237698867917061,
+       "tool": "sim-4.1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 2.5 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 2.3718178041279314,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 4.8 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 4.283299402054399
+      }
+     ]
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "12 upload errors, 12 of them on host-2. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-2",
+      "chance": 0.21058815098367634
+     }
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 28 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 6
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 4.7 times slower than normal on host-3.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.7380179927684365,
+       "host": "host-3"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 28 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 6
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 3.9 times slower than normal on tool sim-4.1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 3.6516724000219254,
+       "tool": "sim-4.1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 98 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 8
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 3.9 times slower than normal on host-1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.599468393437564,
+       "host": "host-1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 2.5 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.402745694108307
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 2.4 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.2665885006543247
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 3.9 times slower than normal on host-1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 3.8248381581623105,
+       "host": "host-1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 2.4 times slower than normal on test cache.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.3415646056644617,
+       "test": "cache"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 52 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 7
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 3.5 times slower than normal on test shader.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 3.325533710606396,
+       "test": "shader"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 2.0 times slower than normal on tool sim-4.1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 1.9837106721941382,
+       "tool": "sim-4.1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 51 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 7
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 4.0 times slower than normal on host-2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.4486872166860847,
+       "host": "host-2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "25 upload errors, 25 of them on host-1. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-1",
+      "chance": 0.3865953539730981
+     }
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 2.2 times slower than normal on tool sim-4.1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 2.1282684388104824,
+       "tool": "sim-4.1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 2.3 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.17318003247492,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 4.3 times slower than normal on host-2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.864590039430186,
+       "host": "host-2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 2.6 times slower than normal on test cache.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.5158396011218427,
+       "test": "cache"
+      }
+     ]
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 4.7 times slower than normal on test cache.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.714774691686034,
+       "test": "cache"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.0 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 5.1 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 4.739721545437351
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 2.3 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.345015630777925,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 4.3 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.174616803368553,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 49 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 7
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 3.0 times slower than normal on test blend.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.8730772069655357,
+       "test": "blend"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "26 upload errors, 26 of them on host-3. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-3",
+      "chance": 0.3739537636283785
+     }
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 4.0 times slower than normal on host-1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.6990948444698004,
+       "host": "host-1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 2.7 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 2.6910574419423936,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.0 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 28 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 6
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "17 upload errors, 17 of them on host-4. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-4",
+      "chance": 0.20548208891414108
+     }
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 4.3 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 4.180157719133422,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 4.0 times slower than normal on test raster.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 3.9678951967041938,
+       "test": "raster"
+      }
+     ]
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "16 upload errors, 16 of them on host-3. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-3",
+      "chance": 0.21990897280629726
+     }
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "16 upload errors, 16 of them on host-1. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-1",
+      "chance": 0.21911617796868088
+     }
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 4.8 times slower than normal on host-2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.75504470448941,
+       "host": "host-2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too few licenses",
+    "right": true,
+    "said": "Jobs wait 28 ms longer for a license. There are too few licenses for the workers.",
+    "longest": "queue",
+    "planted": {
+     "licensesTaken": 6
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 2.5 times slower than normal on host-2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.436189892189577,
+       "host": "host-2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 4.5 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 4.206715810066089
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow compile in one tool version",
+    "right": true,
+    "said": "compile is 4.1 times slower than normal on tool sim-4.2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "compile",
+       "times": 4.127641624957323,
+       "tool": "sim-4.2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 1.8 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 1.83779908712022,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 5.2 times slower than normal on host-2.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 4.6561499272473155,
+       "host": "host-2"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 3.1 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.8529449651949106
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 3.0 times slower than normal on host-1.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.827741957688704,
+       "host": "host-1"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 2.5 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.386652912897989
+      }
+     ]
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 3.7 times slower than normal on test cache.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 3.4774571165442465,
+       "test": "cache"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.0 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 2.2 times slower than normal on test display.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 2.166289306199178,
+       "test": "display"
+      }
+     ]
+    }
+   },
+   {
+    "type": "too many jobs",
+    "right": true,
+    "said": "Jobs wait 3.1 times longer, but every stage runs at its normal speed. More jobs came in than the farm can take.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 3.8 times slower than normal on test blend.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 3.6626474488992242,
+       "test": "blend"
+      }
+     ]
+    }
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "7 upload errors, 7 of them on host-1. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-1",
+      "chance": 0.22902754747774454
+     }
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 2.0 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 1.9294839712791145,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "upload errors on one host",
+    "right": true,
+    "said": "33 upload errors, 33 of them on host-4. These jobs ran again.",
+    "longest": "queue",
+    "planted": {
+     "uploadErrors": {
+      "host": "host-4",
+      "chance": 0.4544062131550163
+     }
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 4.1 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.2898516908288,
+       "host": "host-4"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 3.7 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.5281270399689673
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 3.3 times slower than normal on host-3.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 3.1242198438383637,
+       "host": "host-3"
+      }
+     ]
+    }
+   },
+   {
+    "type": "one test got slower",
+    "right": true,
+    "said": "simulate is 4.5 times slower than normal on test raster.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.0421848867088555,
+       "test": "raster"
+      }
+     ]
+    }
+   },
+   {
+    "type": "healthy",
+    "right": true,
+    "said": "Nothing is slower than normal.",
+    "longest": "queue",
+    "planted": {}
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 5.2 times slower than normal on host-3.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.709413062734529,
+       "host": "host-3"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage everywhere",
+    "right": true,
+    "said": "fetch is 2.6 times slower than normal everywhere.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.5172801219858227
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow storage on one host",
+    "right": true,
+    "said": "fetch is 2.2 times slower than normal on host-3.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "fetch",
+       "times": 2.208177488017827,
+       "host": "host-3"
+      }
+     ]
+    }
+   },
+   {
+    "type": "slow simulation on one host",
+    "right": true,
+    "said": "simulate is 4.4 times slower than normal on host-4.",
+    "longest": "queue",
+    "planted": {
+     "slow": [
+      {
+       "stage": "simulate",
+       "times": 4.258793548168614,
+       "host": "host-4"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "crashes": {
+  "jobs": 10000,
+  "results": 10000,
+  "ran_again": 152,
+  "not_done": 0,
+  "processes_killed": 26
+ },
+ "cost": {
+  "jobs_per_second_traced": 281,
+  "jobs_per_second_untraced": 281,
+  "cost_pct": 0.1
+ }
+}
